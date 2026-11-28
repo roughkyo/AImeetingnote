@@ -1,0 +1,13 @@
+.env
+*.env.local
+__pycache__/
+*.py[cod]
+.pytest_cache/
+tests/
+data/
+tmp_uploads/
+*.db
+*.db-journal
+.venv/
+venv/
+.git/
